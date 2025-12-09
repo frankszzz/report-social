@@ -1,0 +1,18 @@
+[theme]
+# Tema oscuro profesional para el dashboard de marketing analytics
+primaryColor = "#3b82f6"  # Azul primario para elementos interactivos
+backgroundColor = "#0e1117"  # Fondo principal oscuro
+secondaryBackgroundColor = "#1a1d24"  # Fondo secundario (cards, sidebar)
+textColor = "#ffffff"  # Texto principal blanco
+font = "sans serif"  # Fuente sans-serif moderna
+
+[server]
+# Configuración del servidor
+headless = true
+port = 8501
+enableCORS = false
+enableXsrfProtection = true
+
+[browser]
+# Configuración del navegador
+gatherUsageStats = false
